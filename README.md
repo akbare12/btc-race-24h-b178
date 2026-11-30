@@ -18,5 +18,5 @@ Vol-scaled washout sniper for the 24h BTC race: it waits for a real washout, the
 
 ## Grade
 
-- Net PnL: (grade-local rev1, driver process — pending)
-- Trades / win rate / max drawdown / rejected: (pending)
+- Net PnL: +$8.395645 USDC (grade-local rev1, driver process)
+- Trades / win rate / max drawdown / rejected: 4 trades, win rate 100%, max drawdown 0.56%, 0 rejected; fees $0.476255 (net PnL at 2x fees +$7.916351)
